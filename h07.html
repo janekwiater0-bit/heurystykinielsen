@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zasada 07: Elastyczność i efektywność użytkowania | Mini-wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="naglowek-glowny">
+        <a href="index.html" class="logo">Mini-Wiki: UI/UX</a>
+        <button class="przycisk-menu" id="przyciskMenu" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+        <nav aria-label="Nawigacja główna">
+            <ul class="linki-nawigacji" id="menuGlowne">
+                <li><a href="index.html">10 Zasad</a></li>
+                <li><a href="autor.html">O autorze</a></li>
+                <li><a href="zrodla.html">Źródła</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="okruszki" aria-label="Ścieżka nawigacyjna">
+        <a href="index.html">Strona główna</a> &gt; 
+        <span aria-current="page">Zasada 07</span>
+    </nav>
+
+    <div class="zawartosc-strony">
+        <aside class="nawigacja-boczna" aria-label="Lista heurystyk">
+            <ul>
+                <li><a href="h01.html">01. Widoczność statusu</a></li>
+                <li><a href="h02.html">02. Zgodność z rzeczywistością</a></li>
+                <li><a href="h03.html">03. Kontrola i swoboda</a></li>
+                <li><a href="h04.html">04. Spójność i standardy</a></li>
+                <li><a href="h05.html">05. Zapobieganie błędom</a></li>
+                <li><a href="h06.html">06. Rozpoznawanie zamiast pamięci</a></li>
+                <li><a href="h07.html" class="aktywny">07. Elastyczność i efektywność</a></li>
+                <li><a href="h08.html">08. Estetyka i minimalizm</a></li>
+                <li><a href="h09.html">09. Obsługa błędów</a></li>
+                <li><a href="h10.html">10. Pomoc i dokumentacja</a></li>
+            </ul>
+        </aside>
+
+        <main class="tresc-artykulu">
+            <header class="naglowek-artykulu">
+                <span class="plakietka">Zasada 07</span>
+                <h1>Elastyczność i efektywność użytkowania</h1>
+                <p class="tlumaczenie-ang">Oryginalnie: <em>Flexibility and efficiency of use</em></p>
+            </header>
+
+            <section class="opis">
+                <h2>O czym mówi ta zasada?</h2>
+                <p>Skróty i akceleratory – niewidoczne dla początkujących użytkowników – mogą znacznie przyspieszyć pracę osobom zaawansowanym, dzięki czemu system sprawnie obsługuje obie grupy.</p>
+
+                <h3>Dlaczego to jest ważne?</h3>
+                <p>Nowi użytkownicy potrzebują prostych, krok po kroku prowadzonych ścieżek. Jednak osoby korzystające z aplikacji codziennie szybko poczują się spowolnione, jeśli nie będą mogły użyć skrótów, filtrów czy personalizacji.</p>
+
+                <h3>Kluczowe wytyczne projektowe</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Zasada</th>
+                            <th>Jak wdrożyć w praktyce</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Skróty klawiszowe i gesty</strong></td>
+                            <td>Wspieraj popularne skróty (Ctrl+C, Ctrl+Z, ESC do zamykania okien) oraz szybkie gesty na ekranach dotykowych.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Szybkie logowanie</strong></td>
+                            <td>Oferuj logowanie przez Google, Apple, Facebook lub biometrię (Face ID / odcisk palca) obok klasycznego hasła.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Personalizacja</strong></td>
+                            <td>Pozwalaj przypinać ulubione funkcje, zapisywać filtry wyszukiwania i dostosowywać widok do własnych potrzeb.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Akcje zbiorcze</strong></td>
+                            <td>Umożliwiaj zaznaczenie wielu elementów naraz (np. usunięcie 20 e-maili jednym kliknięciem).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="pudelko-z-notatka">
+                <h3>Wskazówka projektowa</h3>
+                <p>W naszym projekcie również zastosowaliśmy akcelerator: powiększone zdjęcie w Lightboxie można zamknąć kliknięciem, ale zaawansowany użytkownik zrobi to błyskawicznie klawiszem ESC.</p>
+            </div>
+
+            <section class="sekcja-galerii">
+                <h2>Przykłady i kontrprzykłady (WWW)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h07.png" alt="Dobry przykład WWW – Zasada 07">
+                            <figcaption><strong>Dobry przykład (WWW):</strong> Ekran logowania Spotify z szybkimi przyciskami „Kontynuuj przez Google / Facebook / Apple” dla oszczędności czasu.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h07-www-zly.gif" alt="Zły przykład WWW – Zasada 07">
+                            <figcaption><strong>Zły przykład (WWW):</strong> Absurdalny sposób wprowadzania numeru telefonu metodą „Lower / Higher” zamiast zwykłego pola tekstowego — brak możliwości szybkiego wpisania danych z klawiatury drastycznie obniża efektywność.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sekcja-galerii">
+                <h2>Przykłady i kontrprzykłady (Mobile)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h07-mobile-dobry.png" alt="Dobry przykład Mobile – Zasada 07">
+                            <figcaption><strong>Dobry przykład (Mobile):</strong> Aplikacja YouTube oferująca gest podwójnego stuknięcia (+10 s), który działa jako szybki skrót przyspieszający przewijanie wideo.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h07-mobile-zly.jpeg" alt="Zły przykład Mobile – Zasada 07">
+                            <figcaption><strong>Zły przykład (Mobile):</strong> Wybór roku za pomocą długiej listy rozwijanej (2005, 2004, 2003...) bez możliwości ręcznego wpisania daty z klawiatury, co zmusza użytkownika do mozolnego przewijania.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <nav class="paginacja" aria-label="Nawigacja między zasadami">
+                <a href="h06.html" class="przycisk-poboczny">← 06</a>
+                <a href="h08.html" class="przycisk-poboczny">08 →</a>
+            </nav>
+        </main>
+    </div>
+<footer class="stopka-glowna">
+  <div class="stopka-kontener">
+    <div class="stopka-kolumna">
+      <div class="stopka-logo">10 Heurystyk UX</div>
+      <p class="stopka-opis">Praktyczny przewodnik po zasadach użyteczności Jakoba Nielsena z przykładami ze stron WWW, aplikacji mobilnych i życia codziennego.</p>
+      <div class="stopka-status">
+        <span class="kropka-statusu"></span> Projekt edukacyjny • 2026
+      </div>
+    </div>
+
+    <div class="stopka-kolumna">
+      <h3>Szybki skok do zasad</h3>
+      <div class="stopka-pigulki">
+        <a href="h01.html">01</a>
+        <a href="h02.html">02</a>
+        <a href="h03.html">03</a>
+        <a href="h04.html">04</a>
+        <a href="h05.html">05</a>
+        <a href="h06.html">06</a>
+        <a href="h07.html">07</a>
+        <a href="h08.html">08</a>
+        <a href="h09.html">09</a>
+        <a href="h10.html">10</a>
+      </div>
+    </div>
+
+    <div class="stopka-kolumna">
+      <h3>Nawigacja</h3>
+      <ul class="stopka-linki">
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="autor.html">O autorze</a></li>
+        <li><a href="zrodla.html">Źródła</a></li>
+      </ul>
+      <a href="#" class="przycisk-gora">↑ Wróć na górę</a>
+    </div>
+  </div>
+
+  <div class="stopka-dol">
+    <p>© 2026 Projekt 10 Heurystyk Nielsena. Zbudowano z dbałością o UX.</p>
+  </div>
+</footer>
+
+    <script>
+        const przyciskMenu = document.getElementById('przyciskMenu');
+        const menuGlowne = document.getElementById('menuGlowne');
+
+        if (przyciskMenu && menuGlowne) {
+            przyciskMenu.addEventListener('click', function() {
+                const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+                przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+                przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+            });
+        }
+
+        const lightbox = document.createElement('div');
+        lightbox.className = 'lightbox';
+        lightbox.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(15,23,42,0.85);z-index:10000;justify-content:center;align-items:center;cursor:zoom-out;';
+        const lightboxImg = document.createElement('img');
+        lightbox.appendChild(lightboxImg);
+        document.body.appendChild(lightbox);
+
+        document.querySelectorAll('main img').forEach(img => {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', () => {
+                if (window.innerWidth <= 767) return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.style.display = 'flex';
+            });
+        });
+
+        lightbox.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') lightbox.style.display = 'none';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zasada 08: Estetyka i minimalizm | Mini-wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="naglowek-glowny">
+        <a href="index.html" class="logo">Mini-Wiki: UI/UX</a>
+        <button class="przycisk-menu" id="przyciskMenu" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+        <nav aria-label="Nawigacja główna">
+            <ul class="linki-nawigacji" id="menuGlowne">
+                <li><a href="index.html">10 Zasad</a></li>
+                <li><a href="autor.html">O autorze</a></li>
+                <li><a href="zrodla.html">Źródła</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="okruszki" aria-label="Ścieżka nawigacyjna">
+        <a href="index.html">Strona główna</a> &gt; 
+        <span aria-current="page">Zasada 08</span>
+    </nav>
+
+    <div class="zawartosc-strony">
+        <aside class="nawigacja-boczna" aria-label="Lista heurystyk">
+            <ul>
+                <li><a href="h01.html">01. Widoczność statusu</a></li>
+                <li><a href="h02.html">02. Zgodność z rzeczywistością</a></li>
+                <li><a href="h03.html">03. Kontrola i swoboda</a></li>
+                <li><a href="h04.html">04. Spójność i standardy</a></li>
+                <li><a href="h05.html">05. Zapobieganie błędom</a></li>
+                <li><a href="h06.html">06. Rozpoznawanie zamiast pamięci</a></li>
+                <li><a href="h07.html">07. Elastyczność i efektywność</a></li>
+                <li><a href="h08.html" class="aktywny">08. Estetyka i minimalizm</a></li>
+                <li><a href="h09.html">09. Obsługa błędów</a></li>
+                <li><a href="h10.html">10. Pomoc i dokumentacja</a></li>
+            </ul>
+        </aside>
+
+        <main class="tresc-artykulu">
+            <header class="naglowek-artykulu">
+                <span class="plakietka">Zasada 08</span>
+                <h1>Estetyka i minimalizm</h1>
+                <p class="tlumaczenie-ang">Oryginalnie: <em>Aesthetic and minimalist design</em></p>
+            </header>
+
+            <section class="opis">
+                <h2>O czym mówi ta zasada?</h2>
+                <p>Interfejsy nie powinny zawierać informacji, które są nieistotne lub rzadko potrzebne. Każda dodatkowa jednostka informacji konkuruje z istotnymi treściami i zmniejsza ich widoczność.</p>
+
+                <h3>Dlaczego to jest ważne?</h3>
+                <p>Minimalizm w UX nie oznacza nudnego, białego projektu – oznacza skupienie na priorytetach. Im więcej zbędnych banerów, ozdobników i tekstów na ekranie, tym dłużej użytkownik szuka tego, po co przyszedł.</p>
+
+                <h3>Kluczowe wytyczne projektowe</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Zasada</th>
+                            <th>Jak wdrożyć w praktyce</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hierarchia wizualna</strong></td>
+                            <td>Wyróżniaj najważniejsze elementy rozmiarem, kontrastem i odstępami (np. jeden wyraźny przycisk główny).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Światło (Whitespace)</strong></td>
+                            <td>Zostawiaj wolną przestrzeń między sekcjami – zwiększa to czytelność i obniża zmęczenie wzroku.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treść bez zbędnych ozdobników</strong></td>
+                            <td>Usuwaj elementy, które nie wspierają celu użytkownika (np. nieczytelne tła za tekstem, nadmiar animacji).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stopniowe ujawnianie</strong></td>
+                            <td>Pokazuj na starcie tylko najważniejsze dane, a szczegóły chowaj pod przyciskiem „Więcej” lub w rozwijanych sekcjach.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="pudelko-z-notatka">
+                <h3>Wskazówka projektowa</h3>
+                <p>Strona główna wyszukiwarki Google to klasyczny przykład 8. heurystyki: logo, pole wyszukiwania i dwa przyciski. Zero rozpraszaczy, 100% skupienia na głównym zadaniu.</p>
+            </div>
+
+            <section class="sekcja-galerii">
+                <h2>Przykłady i kontrprzykłady (WWW)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08.png" alt="Dobry przykład WWW – Zasada 08">
+                            <figcaption><strong>Dobry przykład (WWW):</strong> Minimalistyczna strona główna Google – cała uwaga użytkownika skupia się wyłącznie na polu wyszukiwania.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-www-zly.png" alt="Zły przykład WWW – Zasada 08">
+                            <figcaption><strong>Zły przykład (WWW):</strong> Porównanie układów stron — po lewej przeładowany układ z nadmiarem bloków tekstu, gęstą siatką miniatur i brakiem wolnej przestrzeni (whitespace), co utrudnia skupienie się na kluczowej treści.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sekcja-galerii">
+                <h2>Przykłady i kontrprzykłady (Mobile)</h2>
+                <div class="siatka-przykladow">
+                    <div class="pudelko-przykladu dobry">
+                        <span class="etykieta-statusu">DOBRY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-mobile-dobry.png" alt="Dobry przykład Mobile – Zasada 08">
+                            <figcaption><strong>Dobry przykład (Mobile):</strong> Minimalistyczny interfejs aplikacji Kalkulator — dużo wolnej przestrzeni, czytelna hierarchia wizualna i wyłącznie niezbędne funkcje.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="pudelko-przykladu zly">
+                        <span class="etykieta-statusu">ZŁY PRZYKŁAD</span>
+                        <figure>
+                            <img src="h08-mobile-zly.jpg" alt="Zły przykład Mobile – Zasada 08">
+                            <figcaption><strong>Zły przykład (Mobile):</strong> Przeładowany ekran aplikacji do zamawiania jedzenia („BAD UI/UX DESIGN”) z nadmiarem krzykliwych banerów, kolorów i komunikatów promocyjnych konkurujących o uwagę użytkownika.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <nav class="paginacja" aria-label="Nawigacja między zasadami">
+                <a href="h07.html" class="przycisk-poboczny">← 07</a>
+                <a href="h09.html" class="przycisk-poboczny">09 →</a>
+            </nav>
+        </main>
+    </div>
+<footer class="stopka-glowna">
+  <div class="stopka-kontener">
+    <div class="stopka-kolumna">
+      <div class="stopka-logo">10 Heurystyk UX</div>
+      <p class="stopka-opis">Praktyczny przewodnik po zasadach użyteczności Jakoba Nielsena z przykładami ze stron WWW, aplikacji mobilnych i życia codziennego.</p>
+      <div class="stopka-status">
+        <span class="kropka-statusu"></span> Projekt edukacyjny • 2026
+      </div>
+    </div>
+
+    <div class="stopka-kolumna">
+      <h3>Szybki skok do zasad</h3>
+      <div class="stopka-pigulki">
+        <a href="h01.html">01</a>
+        <a href="h02.html">02</a>
+        <a href="h03.html">03</a>
+        <a href="h04.html">04</a>
+        <a href="h05.html">05</a>
+        <a href="h06.html">06</a>
+        <a href="h07.html">07</a>
+        <a href="h08.html">08</a>
+        <a href="h09.html">09</a>
+        <a href="h10.html">10</a>
+      </div>
+    </div>
+
+    <div class="stopka-kolumna">
+      <h3>Nawigacja</h3>
+      <ul class="stopka-linki">
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="autor.html">O autorze</a></li>
+        <li><a href="zrodla.html">Źródła</a></li>
+      </ul>
+      <a href="#" class="przycisk-gora">↑ Wróć na górę</a>
+    </div>
+  </div>
+
+  <div class="stopka-dol">
+    <p>© 2026 Projekt 10 Heurystyk Nielsena. Zbudowano z dbałością o UX.</p>
+  </div>
+</footer>
+
+    <script>
+        const przyciskMenu = document.getElementById('przyciskMenu');
+        const menuGlowne = document.getElementById('menuGlowne');
+
+        if (przyciskMenu && menuGlowne) {
+            przyciskMenu.addEventListener('click', function() {
+                const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+                przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+                przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+            });
+        }
+
+        const lightbox = document.createElement('div');
+        lightbox.className = 'lightbox';
+        lightbox.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(15,23,42,0.85);z-index:10000;justify-content:center;align-items:center;cursor:zoom-out;';
+        const lightboxImg = document.createElement('img');
+        lightbox.appendChild(lightboxImg);
+        document.body.appendChild(lightbox);
+
+        document.querySelectorAll('main img').forEach(img => {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', () => {
+                if (window.innerWidth <= 767) return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.style.display = 'flex';
+            });
+        });
+
+        lightbox.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') lightbox.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
