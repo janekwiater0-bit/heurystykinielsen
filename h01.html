@@ -215,6 +215,26 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') lightbox.style.display = 'none';
         });
+         <script>
+document.querySelectorAll('main img').forEach(img => {
+    img.style.cursor = 'zoom-in';
+    img.addEventListener('click', () => {
+        const overlay = document.createElement('div');
+        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.9);display:flex;justify-content:center;align-items:center;z-index:10000;cursor:zoom-out;';
+        
+        const fullImg = document.createElement('img');
+        fullImg.src = img.src;
+        fullImg.style.cssText = 'max-width:95vw;max-height:95vh;object-fit:contain;border-radius:6px;';
+        
+        overlay.appendChild(fullImg);
+        document.body.appendChild(overlay);
+
+        const zamknij = () => overlay.remove();
+        overlay.addEventListener('click', zamknij);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') zamknij(); }, { once: true });
+    });
+});
+</script>
     </script>
 </body>
 </html>
