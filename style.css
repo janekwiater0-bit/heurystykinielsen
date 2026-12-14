@@ -1662,3 +1662,6 @@ table tr:hover td {
     main img {
         cursor: default !important;
     }
+.lightbox {
+    display: none !important;
+}
