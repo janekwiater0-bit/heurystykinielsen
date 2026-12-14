@@ -180,7 +180,7 @@
 </footer>
 
 <script>
-document.addEventListener('DOMContentLoaded', () => {
+(() => {
     const przyciskMenu = document.getElementById('przyciskMenu');
     const menuGlowne = document.getElementById('menuGlowne');
 
@@ -196,15 +196,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!obrazy.length) return;
 
     const overlay = document.createElement('div');
-    overlay.className = 'lightbox';
-    overlay.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(7,11,20,0.92);z-index:10000;justify-content:center;align-items:center;padding:1rem;cursor:zoom-out;';
+    overlay.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(7,11,20,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:99999;justify-content:center;align-items:center;padding:1rem;cursor:zoom-out;';
 
     const zamknijBtn = document.createElement('button');
     zamknijBtn.textContent = '✕';
     zamknijBtn.setAttribute('aria-label', 'Zamknij powiększenie');
-    zamknijBtn.style.cssText = 'position:fixed;top:1rem;right:1.25rem;background:rgba(255,255,255,0.12);color:#fff;border:1px solid rgba(255,255,255,0.25);border-radius:999px;width:42px;height:42px;font-size:1.25rem;cursor:pointer;z-index:10001;';
+    zamknijBtn.style.cssText = 'position:fixed;top:1rem;right:1.25rem;background:rgba(255,255,255,0.14);color:#fff;border:1px solid rgba(255,255,255,0.3);border-radius:999px;width:42px;height:42px;font-size:1.25rem;cursor:pointer;z-index:100000;';
 
     const fullImg = document.createElement('img');
+    fullImg.style.cssText = 'max-width:92vw;max-height:85vh;object-fit:contain;border-radius:12px;border:1px solid rgba(255,255,255,0.2);box-shadow:0 25px 60px rgba(0,0,0,0.85);';
+
     overlay.appendChild(fullImg);
     overlay.appendChild(zamknijBtn);
     document.body.appendChild(overlay);
@@ -215,11 +216,11 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     obrazy.forEach(img => {
-        img.style.cursor = 'zoom-in';
+        img.style.setProperty('cursor', 'zoom-in', 'important');
         img.addEventListener('click', () => {
             fullImg.src = img.src;
             fullImg.alt = img.alt || '';
-            overlay.style.display = 'flex';
+            overlay.style.setProperty('display', 'flex', 'important');
             document.body.style.overflow = 'hidden';
         });
     });
@@ -231,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && overlay.style.display === 'flex') zamknij();
     });
-});
+})();
 </script>
 </body>
 </html>

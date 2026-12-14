@@ -172,25 +172,60 @@
             </nav>
         </main>
     </div>
-        <script>
-document.querySelectorAll('main img').forEach(img => {
-    img.style.cursor = 'zoom-in';
-    img.addEventListener('click', () => {
-        const overlay = document.createElement('div');
-        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.9);display:flex;justify-content:center;align-items:center;z-index:10000;cursor:zoom-out;';
-        
-        const fullImg = document.createElement('img');
-        fullImg.src = img.src;
-        fullImg.style.cssText = 'max-width:95vw;max-height:95vh;object-fit:contain;border-radius:6px;';
-        
-        overlay.appendChild(fullImg);
-        document.body.appendChild(overlay);
+<script>
+(() => {
+    const przyciskMenu = document.getElementById('przyciskMenu');
+    const menuGlowne = document.getElementById('menuGlowne');
 
-        const zamknij = () => overlay.remove();
-        overlay.addEventListener('click', zamknij);
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') zamknij(); }, { once: true });
+    if (przyciskMenu && menuGlowne) {
+        przyciskMenu.addEventListener('click', () => {
+            const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+            przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+            przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+        });
+    }
+
+    const obrazy = document.querySelectorAll('main img');
+    if (!obrazy.length) return;
+
+    const overlay = document.createElement('div');
+    overlay.style.cssText = 'display:none;position:fixed;inset:0;background:rgba(7,11,20,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:99999;justify-content:center;align-items:center;padding:1rem;cursor:zoom-out;';
+
+    const zamknijBtn = document.createElement('button');
+    zamknijBtn.textContent = '✕';
+    zamknijBtn.setAttribute('aria-label', 'Zamknij powiększenie');
+    zamknijBtn.style.cssText = 'position:fixed;top:1rem;right:1.25rem;background:rgba(255,255,255,0.14);color:#fff;border:1px solid rgba(255,255,255,0.3);border-radius:999px;width:42px;height:42px;font-size:1.25rem;cursor:pointer;z-index:100000;';
+
+    const fullImg = document.createElement('img');
+    fullImg.style.cssText = 'max-width:92vw;max-height:85vh;object-fit:contain;border-radius:12px;border:1px solid rgba(255,255,255,0.2);box-shadow:0 25px 60px rgba(0,0,0,0.85);';
+
+    overlay.appendChild(fullImg);
+    overlay.appendChild(zamknijBtn);
+    document.body.appendChild(overlay);
+
+    const zamknij = () => {
+        overlay.style.display = 'none';
+        document.body.style.overflow = '';
+    };
+
+    obrazy.forEach(img => {
+        img.style.setProperty('cursor', 'zoom-in', 'important');
+        img.addEventListener('click', () => {
+            fullImg.src = img.src;
+            fullImg.alt = img.alt || '';
+            overlay.style.setProperty('display', 'flex', 'important');
+            document.body.style.overflow = 'hidden';
+        });
     });
-});
+
+    overlay.addEventListener('click', (e) => {
+        if (e.target === overlay || e.target === zamknijBtn) zamknij();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && overlay.style.display === 'flex') zamknij();
+    });
+})();
 </script>
     <footer class="stopka-glowna">
   <div class="stopka-kontener">

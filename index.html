@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wiater Jan</title>
+    <title>10 Heurystyk Jakoba Nielsena | Mini-Wiki UI/UX</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="naglowek-glowny">
         <a href="index.html" class="logo" style="text-decoration: none;">Mini-Wiki: UI/UX</a>
+        <button class="przycisk-menu" id="przyciskMenu" aria-label="Otwórz menu" aria-expanded="false">☰</button>
         <nav aria-label="Nawigacja główna">
-            <ul class="linki-nawigacji">
+            <ul class="linki-nawigacji" id="menuGlowne">
                 <li><a href="index.html" aria-current="page">10 Zasad</a></li>
                 <li><a href="autor.html">O autorze</a></li>
                 <li><a href="zrodla.html">Źródła</a></li>
@@ -21,7 +22,7 @@
     <main class="kontener">
         <section class="sekcja-tytulowa">
             <h1>10 Heurystyk Jakoba Nielsena</h1>
-            <p>Zbiór fundamentalnych zasad projektowania użytecznych i intuicyjnych interfejsów (UI/UX). Poznaj teorię i zobacz praktyczne przykłady.</p>
+            <p>Zbiór fundamentalnych zasad projektowania użytecznych i intuicyjnych interfejsów (UI/UX). Poznaj teorię i zobacz praktyczne przykłady ze stron WWW oraz aplikacji mobilnych.</p>
         </section>
 
         <section class="opis">
@@ -34,9 +35,9 @@
         </section>
 
         <section class="biografia-autora" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
-            <div style="flex: 1; min-width: 300px;">
+            <div style="flex: 1; min-width: 280px;">
                 <h2>Twórca 10 heurystyk: Jakob Nielsen</h2>
-                <p style="color: var(--kolor-tekstu-wyciszony); font-size: 1.05rem;">Zestaw 10 ogólnych zasad użyteczności został opublikowany w 1994 roku przez duńskiego badacza Jakoba Nielsena. Dowiedz się, kim jest "król użyteczności" i jak zrewolucjonizował branżę IT, wprowadzając koncepcję taniej inżynierii użyteczności.</p>
+                <p style="color: var(--text-muted); font-size: 1.05rem;">Zestaw 10 ogólnych zasad użyteczności został opublikowany w 1994 roku przez duńskiego badacza Jakoba Nielsena. Dowiedz się, kim jest „król użyteczności” i jak zrewolucjonizował branżę IT, wprowadzając koncepcję taniej inżynierii użyteczności.</p>
             </div>
             <div>
                 <a href="autor.html" class="przycisk-glowny">Poznaj sylwetkę autora →</a>
@@ -47,57 +48,57 @@
             <article class="karta">
                 <div class="numer-karty">01</div>
                 <h2>Pokazuj status systemu</h2>
-                <p class="opis-karty">System powinien zawsze informować użytkownika o tym, co się dzieje.</p>
-                <a href="h01.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">System powinien zawsze informować użytkownika o tym, co się dzieje, poprzez odpowiednią i szybką informację zwrotną.</p>
+                <a href="h01.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">02</div>
                 <h2>Zachowaj zgodność z rzeczywistością</h2>
-                <p class="opis-karty">System powinien posługiwać się językiem zrozumiałym dla użytkownika.</p>
-                <a href="h02.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">System powinien posługiwać się językiem, pojęciami i metaforami zrozumiałymi dla użytkownika zamiast żargonu technicznego.</p>
+                <a href="h02.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">03</div>
                 <h2>Daj użytkownikowi pełną kontrolę</h2>
-                <p class="opis-karty">Zapewnij "wyjście awaryjne" w przypadku pomyłki.</p>
-                <a href="h03.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Zapewnij wyraźne „wyjście awaryjne” (Cofnij, Anuluj, Zamknij) na wypadek pomyłki użytkownika.</p>
+                <a href="h03.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">04</div>
                 <h2>Trzymaj się standardów i zachowaj spójność</h2>
-                <p class="opis-karty">Stosuj ogólnie przyjęte konwencje platformy.</p>
-                <a href="h04.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Stosuj ogólnie przyjęte konwencje platformy oraz spójne nazewnictwo i wygląd w całym serwisie.</p>
+                <a href="h04.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">05</div>
                 <h2>Zapobiegaj błędom</h2>
-                <p class="opis-karty">Projektuj interfejs tak, aby eliminować warunki sprzyjające pomyłkom.</p>
-                <a href="h05.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Projektuj interfejs tak, aby eliminować warunki sprzyjające pomyłkom i ostrzegać przed krytycznymi akcjami.</p>
+                <a href="h05.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">06</div>
                 <h2>Wybieranie zamiast pamiętania</h2>
-                <p class="opis-karty">Minimalizuj obciążenie pamięci użytkownika.</p>
-                <a href="h06.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Minimalizuj obciążenie pamięci użytkownika poprzez widoczne opcje, podpowiedzi i historię działań.</p>
+                <a href="h06.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">07</div>
                 <h2>Zapewnij elastyczność i efektywność</h2>
-                <p class="opis-karty">Interfejs powinien wspierać początkujących i zaawansowanych.</p>
-                <a href="h07.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Interfejs powinien wspierać zarówno początkujących, jak i zaawansowanych dzięki skrótom i akceleratorom.</p>
+                <a href="h07.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta">
                 <div class="numer-karty">08</div>
                 <h2>Dbaj o estetykę i umiar</h2>
-                <p class="opis-karty">Usuń z interfejsu wszelkie nieistotne informacje.</p>
-                <a href="h08.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Usuń z interfejsu wszelkie nieistotne informacje i rozpraszacze, skupiając uwagę na kluczowych treściach.</p>
+                <a href="h08.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
 
             <article class="karta wyrozniona-karta">
@@ -110,14 +111,65 @@
             <article class="karta">
                 <div class="numer-karty">10</div>
                 <h2>Zadbaj o pomoc i dokumentację</h2>
-                <p class="opis-karty">Czasem system wymaga łatwej do przeszukiwania dokumentacji.</p>
-                <a href="h10.html" class="przycisk-glowny">Zobacz pełną analizę</a>
+                <p class="opis-karty">Zapewnij łatwą do przeszukiwania dokumentację oraz zwięzłe instrukcje krok po kroku, gdy system wymaga wsparcia.</p>
+                <a href="h10.html" class="przycisk-glowny">Zobacz pełną analizę →</a>
             </article>
         </section>
     </main>
 
     <footer class="stopka-glowna">
-        <p> Opracował: Jan Wiater 22992</p>
+        <div class="stopka-kontener">
+            <div class="stopka-kolumna">
+                <div class="stopka-logo">10 Heurystyk UX</div>
+                <p class="stopka-opis">Praktyczny przewodnik po zasadach użyteczności Jakoba Nielsena z przykładami ze stron WWW, aplikacji mobilnych i życia codziennego.</p>
+                <div class="stopka-status">
+                    <span class="kropka-statusu"></span> Projekt edukacyjny • 2026
+                </div>
+            </div>
+
+            <div class="stopka-kolumna">
+                <h3>Szybki skok do zasad</h3>
+                <div class="stopka-pigulki">
+                    <a href="h01.html">01</a>
+                    <a href="h02.html">02</a>
+                    <a href="h03.html">03</a>
+                    <a href="h04.html">04</a>
+                    <a href="h05.html">05</a>
+                    <a href="h06.html">06</a>
+                    <a href="h07.html">07</a>
+                    <a href="h08.html">08</a>
+                    <a href="h09.html">09</a>
+                    <a href="h10.html">10</a>
+                </div>
+            </div>
+
+            <div class="stopka-kolumna">
+                <h3>Nawigacja</h3>
+                <ul class="stopka-linki">
+                    <li><a href="index.html">Strona główna</a></li>
+                    <li><a href="autor.html">O autorze</a></li>
+                    <li><a href="zrodla.html">Źródła</a></li>
+                </ul>
+                <a href="#" class="przycisk-gora">↑ Wróć na górę</a>
+            </div>
+        </div>
+
+        <div class="stopka-dol">
+            <p>© 2026 Projekt 10 Heurystyk Nielsena • Opracował: Jan Wiater 22992</p>
+        </div>
     </footer>
+
+    <script>
+        const przyciskMenu = document.getElementById('przyciskMenu');
+        const menuGlowne = document.getElementById('menuGlowne');
+
+        if (przyciskMenu && menuGlowne) {
+            przyciskMenu.addEventListener('click', () => {
+                const czyOtwarte = menuGlowne.classList.toggle('otwarte');
+                przyciskMenu.textContent = czyOtwarte ? '✕' : '☰';
+                przyciskMenu.setAttribute('aria-expanded', czyOtwarte);
+            });
+        }
+    </script>
 </body>
 </html>
