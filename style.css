@@ -1655,13 +1655,7 @@ table tr:hover td {
         transition-duration: 0.01ms !important;
     }
 }
-.lightbox {
-        display: none !important;
-    }
 
     main img {
         cursor: default !important;
     }
-.lightbox {
-    display: none !important;
-}
